@@ -1,20 +1,20 @@
 {
-  "name": "pytoml",
-  "package": "pytoml",
-  "version": "1.0.0",
-  "title": "مكتبة pytoml — مكتبة pytoml للغة APL للغة APL",
-  "description": "مكتبة pytoml للغة APL. كلمات عربية للغة APL تلف حزمة pytoml.",
-  "entry": "pytoml_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytoml"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytoml"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytoml"
+ "name": "pytoml",
+ "package": "pytoml",
+ "version": "1.0.0",
+ "title": "مكتبة pytoml للغة APL",
+ "description": "مكتبة pytoml للغة APL. كلمات عربية للغة APL تلف حزمة pytoml.",
+ "entry": "pytoml_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytoml"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytoml"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytoml"
 }
