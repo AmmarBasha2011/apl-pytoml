@@ -3,7 +3,7 @@
  "package": "pytoml",
  "version": "1.0.0",
  "title": "مكتبة pytoml للغة APL",
- "description": "مكتبة pytoml للغة APL. كلمات عربية للغة APL تلف حزمة pytoml.",
+ "description": "تحليل ملفات TOML وكتابتها بأسماء عربية: التواريخ والأخطاء.",
  "entry": "pytoml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
